@@ -1,0 +1,16 @@
+# 忽略真实凭据与本地缓存
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+.npmrc
+.pypirc
+.netrc
+id_rsa
+id_ed25519
+node_modules/
+dist/

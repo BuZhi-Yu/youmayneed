@@ -1,0 +1,3 @@
+# 反例：故意漏掉 .env 规则，用于验证 audit-env 的覆盖检查
+node_modules/
+dist/

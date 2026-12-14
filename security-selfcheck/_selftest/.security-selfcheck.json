@@ -1,0 +1,14 @@
+{
+  "$comment": "项目级脱敏检查配置，放在项目根目录。excludePaths 用于排除确定只含合成数据的目录（自检样例、文档示例生成物等）。",
+  "severityFloor": "low",
+  "excludePaths": [
+    "**/_selftest/**",
+    "**/fixtures/**",
+    "**/testdata/**",
+    "**/snapshots/**"
+  ],
+  "allowPatterns": [],
+  "pii": {
+    "enabled": true
+  }
+}

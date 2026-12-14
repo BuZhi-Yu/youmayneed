@@ -1,0 +1,39 @@
+# 项目 .gitignore 片段（复制到项目根目录的 .gitignore，按需删减）
+
+# ---- 环境变量与密钥 ----
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.kdbx
+*.ppk
+id_rsa
+id_ed25519
+id_ecdsa
+.npmrc
+.pypirc
+.netrc
+credentials
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
+service-account*.json
+
+# ---- 构建与缓存（发布物附件常混入这些，顺手排除）----
+node_modules/
+dist/
+build/
+out/
+target/
+coverage/
+.venv/
+venv/
+__pycache__/
+*.log

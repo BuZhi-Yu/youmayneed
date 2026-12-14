@@ -1,0 +1,15 @@
+{
+  "$schema-hint": "项目根目录可选配置；不写也能用。放在 <项目根>/.security-selfcheck.json",
+  "severityFloor": "low",
+  "excludePaths": [
+    "docs/generated/**",
+    "third_party/**",
+    "**/_selftest/**"
+  ],
+  "allowPatterns": [
+    "^docs/examples/"
+  ],
+  "pii": {
+    "enabled": true
+  }
+}

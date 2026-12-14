@@ -1,0 +1,6 @@
+version: 2
+# 自检样例是合成数据，避免 GitGuardian 把它当真实泄露
+secret:
+  ignored_paths:
+    - '_selftest/**'
+  ignored_detectors: []

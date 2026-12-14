@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "you-may-need dashboard",
+    "description": "Adds a right-sidebar page that reads the local you-may-need repository: skill routes, project memory files, and four consistency checks. Open it from the right sidebar's guide card, and use the /ymn command for the same data as JSON. Read-only: it never writes to the repository, calls the network, or sends a model request.",
+    "detail": "docs/DETAIL.md"
+  }
+}

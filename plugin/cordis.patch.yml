@@ -1,0 +1,4 @@
+# Host half: registers the /ymn command. The Client half renders the panel.
+- insert:
+    - id: you-may-need-dashboard
+      name: you-may-need-dashboard

@@ -1,0 +1,31 @@
+# GitGuardian secrets scan — 复制到 <项目>/.github/workflows/gitguardian.yml
+#
+# 前置条件：
+#   1. 在 GitGuardian 控制台创建 Service Account 或 Personal Access Token（Free 计划用 PAT）；
+#   2. 仓库 Settings → Secrets and variables → Actions → New repository secret，
+#      名称 GITGUARDIAN_API_KEY，值粘贴 token；不要把 token 写进本文件；
+#   3. 在分支保护里把 "GitGuardian scan" 设为 Required status check。
+#
+# 文档：https://docs.gitguardian.com/ggshield-docs/integrations/cicd-integrations/github-actions
+name: GitGuardian scan
+
+on: [push, pull_request]
+
+jobs:
+  scanning:
+    name: GitGuardian scan
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # 取全量历史，才能扫描多个 commit
+
+      - name: GitGuardian scan
+        uses: GitGuardian/ggshield/actions/secret@v1.57.0
+        env:
+          GITHUB_PUSH_BEFORE_SHA: ${{ github.event.before }}
+          GITHUB_PUSH_BASE_SHA: ${{ github.event.base }}
+          GITHUB_PULL_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          GITHUB_DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          GITGUARDIAN_API_KEY: ${{ secrets.GITGUARDIAN_API_KEY }}

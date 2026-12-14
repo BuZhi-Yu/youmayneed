@@ -1,0 +1,42 @@
+# 发布到公开仓库时排除的路径/文件（gitignore 风格）。
+#
+# scripts/publish.ps1 按这张表导出干净副本；.gitignore 里有同一份，scripts/verify.ps1 会检查两边一致。
+#
+# 写法：
+#   xxx/        排除根目录 xxx 整个目录
+#   **/yyy      排除任意层级下同名文件
+#   *.zzz       排除任意层级下同后缀文件
+#   .env        排除同名文件
+# 空行和 # 开头的行忽略。
+
+# 项目记忆与个人经验：含真实项目名、本机路径、未公开的取舍
+# --- 公开版排除开始 ---
+# 这一段只在导出「公开版」时生效；私有仓库做完整备份时用 publish.ps1 -IncludePrivate 跳过它们
+memory-bank/
+**/LESSONS.md
+route/
+# 插件内部方案（不属于公开框架）
+PLAN.md
+# --- 公开版排除结束 ---
+
+# memory-checkpoint 的快照：派生数据，两种模式都不带
+.backups/
+
+# selfcheck 报告：运行产物，含本机路径
+selfcheck*.md
+
+# 本地凭据（注意：`_selftest/` 下的合成 .env 是自检样例，publish.ps1 会保留）
+.env
+*.pem
+*.key
+*.p12
+*.pfx
+
+# 运行时垃圾
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
