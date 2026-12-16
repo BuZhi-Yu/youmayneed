@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "you-may-need dashboard",
+    "description": "Adds a right-sidebar page for the skill library (routes, bundled default set, DSH skill catalog, import, trigger editing, router-repo builder), project memory, health checks, and settings (module toggles, active router, global route). Open it from the right sidebar's guide card, or use /ymn for the same data as JSON. Writes only on explicit commands: the user data folder user/ and state file ~/.dsh/you-may-need-dashboard.json; installing a skill writes ~/.dsh/skills/<name>; enabling the global route writes ~/.dsh/skills/you-may-need-index and creates a ~/.dsh/you-may-need junction. No network access and no model requests.",
+    "detail": "docs/DETAIL.md"
+  }
+}

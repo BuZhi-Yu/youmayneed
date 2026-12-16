@@ -1,0 +1,52 @@
+# 仓库级忽略规则
+
+# ---- 公开仓库排除（与 publish-exclude.txt 保持一致，scripts/verify.ps1 会检查） ----
+# 项目记忆、每个 skill 的经验库：含真实项目名与本机信息，不公开
+memory-bank/
+**/LESSONS.md
+route/
+PLAN.md
+.backups/
+selfcheck*.md
+
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 密钥与凭据
+.env
+.env.*
+!.env.example
+!.env.template
+!**/_selftest/**/.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.kdbx
+*.ppk
+.npmrc
+.pypirc
+.netrc
+id_rsa
+id_ed25519
+id_ecdsa
+credentials
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
+service-account*.json
+
+# 编辑器 / 构建
+.vscode/
+.idea/
+node_modules/
+.cache/
+dist/
+build/
+__pycache__/
+*.pyc

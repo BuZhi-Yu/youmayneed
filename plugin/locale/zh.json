@@ -1,7 +1,0 @@
-{
-  "meta": {
-    "title": "you-may-need 面板",
-    "description": "在右侧栏加一个页面，读取本地的 you-may-need 仓库：技能路由、项目记忆文件和四项一致性检查。从右侧栏的引导卡片打开；同一份数据也可以用 /ymn 命令以 JSON 取。只读：不写仓库、不联网、不产生模型请求。",
-    "detail": "docs/DETAIL.md"
-  }
-}

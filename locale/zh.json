@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "you-may-need 面板",
+    "description": "在右侧栏加一个页面：技能仓库（路由、默认技能集、DSH 技能目录、导入、改触发词、路由仓库构建器）、项目记忆、体检和设置（模块开关、路由仓库、全局路由）。从右侧栏的引导卡片打开；同一份数据也可以用 /ymn 命令以 JSON 取。只在显式命令时写入：用户数据目录 user/、状态文件 ~/.dsh/you-may-need-dashboard.json；安装 skill 时写 ~/.dsh/skills/<name>；开启全局路由时写 ~/.dsh/skills/you-may-need-index 并建 ~/.dsh/you-may-need junction。不联网、不产生模型请求。",
+    "detail": "docs/DETAIL.md"
+  }
+}

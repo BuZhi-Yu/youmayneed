@@ -1,25 +1,16 @@
-# 仓库级忽略规则
-
-# ---- 公开仓库排除（与 publish-exclude.txt 保持一致，scripts/verify.ps1 会检查） ----
-# 项目记忆、每个 skill 的经验库：含真实项目名与本机信息，不公开
-memory-bank/
-**/LESSONS.md
-route/
-PLAN.md
+# 用户数据（绝不公开）
+user/
 .backups/
 selfcheck*.md
-
 *.log
 .DS_Store
 Thumbs.db
 desktop.ini
 
-# 密钥与凭据
+# 凭据
 .env
 .env.*
 !.env.example
-!.env.template
-!**/_selftest/**/.env
 *.pem
 *.key
 *.p12
